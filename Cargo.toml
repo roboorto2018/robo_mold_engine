@@ -1,0 +1,13 @@
+[package]
+name = "robo_mold_engine"
+version = "0.1.0"
+edition = "2021"
+description = "robo mold engine: lays an object onto an organic surface and bends it to sit on it (live preview and full geometry)"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
